@@ -1,0 +1,8 @@
+# Runtime
+fastapi
+uvicorn[standard]
+
+# Dev
+pytest
+pytest-asyncio
+httpx
